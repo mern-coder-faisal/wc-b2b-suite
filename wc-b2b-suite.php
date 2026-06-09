@@ -2,8 +2,7 @@
 /**
  * Username:          @faisal182250
  * Plugin Name:       WooCommerce B2B Suite
- * Plugin URI:        https://wordpress.org/plugins/wc-b2b-suite/
- * SVN URL:           https://plugins.svn.wordpress.org/wc-b2b-suite/	
+ * Plugin URI:        https://github.com/mern-coder-faisal/wc-b2b-suite	
  * Description:       A comprehensive B2B & B2C role-based WooCommerce plugin with wholesale pricing tiers, catalog mode, enquiry buttons, quick reorder, and Elementor widget support.
  * Version:           1.0.0
  * Author:            Faisal Ahmed
